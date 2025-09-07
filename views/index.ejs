@@ -1,0 +1,70 @@
+<!--
+    REAL-TIME LOCATION TRACKER - HTML TEMPLATE
+    
+    This EJS template creates the main page structure for our location tracking app.
+    EJS (Embedded JavaScript) allows us to create dynamic HTML templates.
+    
+    Page Structure:
+    1. HTML head with meta tags, title, and CSS/JS library imports
+    2. Body with a full-screen map container
+    3. JavaScript library imports at the bottom for better performance
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ========== META TAGS FOR BROWSER COMPATIBILITY ========== -->
+    
+    <!-- Set character encoding to UTF-8 for proper display of special characters -->
+    <meta charset="UTF-8">
+    
+    <!-- Make the page responsive on mobile devices -->
+    <!-- This viewport meta tag ensures the page scales properly on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page title that appears in the browser tab -->
+    <title>Realtime Location Tracker</title>
+    
+    <!-- ========== CSS IMPORTS ========== -->
+    
+    <!-- Import Leaflet CSS for map styling -->
+    <!-- This provides all the visual styles for the interactive map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" 
+          integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI=" 
+          crossorigin="" />
+    
+    <!-- Import our custom CSS styles -->
+    <!-- This file contains our application-specific styling -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- ========== MAIN CONTENT AREA ========== -->
+    
+    <!-- 
+        Container div where the interactive map will be rendered
+        The map will fill this entire div (styled to be full-screen in CSS)
+    -->
+    <div id="map"></div>
+    
+    <!-- ========== JAVASCRIPT IMPORTS ========== -->
+    <!-- 
+        JavaScript files are loaded at the bottom for better page performance
+        This ensures HTML loads first, then JavaScript enhances the functionality
+    -->
+    
+    <!-- Socket.IO client library for real-time communication with server -->
+    <!-- This is automatically served by our Express server -->
+    <script src="/socket.io/socket.io.js"></script>
+    
+    <!-- Leaflet JavaScript library for interactive maps -->
+    <!-- Must match the CSS version for compatibility -->
+    <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"
+            integrity="sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM="
+            crossorigin=""></script>
+    
+    <!-- Our custom JavaScript file containing map logic and location handling -->
+    <script src="/js/script.js"></script>
+</body>
+</html>
+</body>
+</html>

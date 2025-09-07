@@ -1,0 +1,120 @@
+/**
+ * REAL-TIME LOCATION TRACKER - STYLESHEET
+ * 
+ * This CSS file styles our location tracking application.
+ * The main goal is to create a full-screen map experience.
+ * 
+ * Key Features:
+ * 1. Full-screen map layout
+ * 2. Responsive design for mobile devices
+ * 3. Clean, minimal interface
+ */
+
+/* ========== GLOBAL RESET AND BASE STYLES ========== */
+
+/* 
+ * CSS Reset: Remove default browser styling to ensure consistent appearance
+ * across different browsers (Chrome, Firefox, Safari, etc.)
+ */
+* {
+    margin: 0;                          /* Remove default margins from all elements */
+    padding: 0;                         /* Remove default padding from all elements */
+    box-sizing: border-box;             /* Include padding and border in element width/height calculations */
+    font-family: 'Poppins', sans-serif; /* Set a modern, clean font for all text */
+}
+
+/* ========== FULL-SCREEN LAYOUT ========== */
+
+/* 
+ * Make html and body elements take up the full browser window
+ * This creates a foundation for our full-screen map
+ */
+html, body {
+    width: 100%;                        /* Full viewport width */
+    height: 100%;                       /* Full viewport height */
+    overflow: hidden;                   /* Prevent scrollbars from appearing */
+    background-color: #2c3e50;          /* Dark background color as fallback */
+}
+
+/* ========== MAP CONTAINER STYLING ========== */
+
+/* 
+ * Style the main map container to fill the entire screen
+ * This creates an immersive, full-screen map experience
+ */
+#map {
+    width: 100%;                        /* Full width of the parent container */
+    height: 100%;                       /* Full height of the parent container */
+    z-index: 1;                         /* Ensure map appears above other elements */
+    border: none;                       /* Remove any default borders */
+    outline: none;                      /* Remove focus outline */
+}
+
+/* ========== RESPONSIVE DESIGN FOR MOBILE DEVICES ========== */
+
+/* 
+ * Mobile-specific styles for screens smaller than 768px (tablets and phones)
+ * These ensure the app works well on mobile devices
+ */
+@media (max-width: 768px) {
+    #map {
+        width: 100vw;                   /* Use viewport width units for better mobile support */
+        height: 100vh;                  /* Use viewport height units for better mobile support */
+        position: fixed;                /* Fix position to prevent mobile browser issues */
+        top: 0;                         /* Position at top of screen */
+        left: 0;                        /* Position at left of screen */
+    }
+    
+    /* 
+     * Ensure body doesn't interfere with mobile layout
+     */
+    body {
+        position: fixed;                /* Prevent mobile browser address bar issues */
+        overflow: hidden;               /* Prevent any scrolling on mobile */
+    }
+}
+
+/* ========== LEAFLET MAP CUSTOMIZATIONS ========== */
+
+/* 
+ * Custom styles for Leaflet map controls and elements
+ * These enhance the default Leaflet appearance
+ */
+
+/* Style the zoom control buttons */
+.leaflet-control-zoom a {
+    background-color: rgba(255, 255, 255, 0.9) !important; /* Semi-transparent white background */
+    border: 1px solid #ccc !important;                      /* Light gray border */
+    border-radius: 4px !important;                          /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;      /* Subtle shadow */
+}
+
+/* Style the attribution control (copyright notice) */
+.leaflet-control-attribution {
+    background-color: rgba(255, 255, 255, 0.8) !important; /* Semi-transparent background */
+    font-size: 11px !important;                             /* Smaller font size */
+    padding: 2px 5px !important;                            /* Compact padding */
+}
+
+/* ========== MARKER POPUP CUSTOMIZATIONS ========== */
+
+/* 
+ * Style the popup that appears when clicking on user markers
+ */
+.leaflet-popup-content-wrapper {
+    background-color: #34495e !important;                   /* Dark background */
+    color: white !important;                                /* White text */
+    border-radius: 8px !important;                          /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3) !important;      /* Enhanced shadow */
+}
+
+.leaflet-popup-content {
+    font-family: 'Poppins', sans-serif !important;         /* Consistent font */
+    font-size: 12px !important;                             /* Appropriate size */
+    margin: 8px 12px !important;                            /* Comfortable spacing */
+}
+
+/* Style the popup tip (arrow pointing to marker) */
+.leaflet-popup-tip {
+    background-color: #34495e !important;                   /* Match popup background */
+}

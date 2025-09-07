@@ -1,0 +1,44 @@
+{
+  "name": "realtime-tracker",
+  "version": "1.0.0",
+  "description": "A real-time location tracking application using Socket.IO for WebSocket communication and Leaflet.js for interactive maps. Allows multiple users to share and view each other's locations in real-time.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "realtime",
+    "location",
+    "tracking",
+    "socket.io",
+    "leaflet",
+    "express",
+    "geolocation",
+    "websocket",
+    "maps",
+    "gps"
+  ],
+  "author": "Ayush Mondal",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayushh9999/Real-Time-Tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ayushh9999/Real-Time-Tracker/issues"
+  },
+  "homepage": "https://github.com/ayushh9999/Real-Time-Tracker#readme"
+}
